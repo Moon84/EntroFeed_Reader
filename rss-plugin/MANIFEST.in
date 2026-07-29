@@ -1,0 +1,4 @@
+include README.md
+prune tests
+prune build
+prune *.egg-info
